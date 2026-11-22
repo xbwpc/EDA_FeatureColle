@@ -1212,6 +1212,7 @@ Innovus_C
 Innovus_CPU_Opt
 Innovus_DFM
 Innovus_DFM_Opt
+Innovus_ECO_Opt
 Innovus_GigaPlace_XL_Opt
 Innovus_Hier_Opt
 Innovus_Impl_System
