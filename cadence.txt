@@ -578,6 +578,7 @@ CELL3_WIDEWIRE
 CFDE_Option
 CFD_ADVANCE_PLUS
 CFD_BASIC
+CFMA_Basic
 CHDL_DesignAccess
 CHDL_DesignAccess_Unix
 CHN_VIS400_NG
@@ -587,6 +588,7 @@ CICNG_328
 CICNG_328_abc
 CICNG_801
 CICNG_802
+CICNG_916
 CISOption
 CMM
 CMP_Copper_Prediction_CDN
@@ -723,6 +725,7 @@ Conformal_LP_GXL
 Conformal_Low_Power
 Conformal_Low_Power_GXL
 Conformal_Ultra
+Congestion_Analysis
 Conn2sch_ASG
 Connections
 Continuum
@@ -1073,6 +1076,11 @@ GDS_IF
 GDT_ENTERPRISE
 GDT_IF
 GEN_PDK
+GEN100 
+GEN30 
+GEN40 
+GEN80 
+GEN90 
 GRANITE_EXTENSION
 GSM_Simulation_Runtime
 Gate_Ensemble_DSM
@@ -1132,12 +1140,15 @@ IFF_100
 INCA
 INNOVUS
 INNOVUS_MS_OPT
+INVS02G
 INVS03
+INVS03G
 INVS05
 INVS07
 INVS10
 INVS100
 INVS20
+INVS25
 INVS30
 INVS35
 INVS40
@@ -1145,11 +1156,20 @@ INVS45
 INVS46
 INVS48
 INVS50
+INVS500
+INVS530
+INVS540
 INVS55
+INVS56
+INVS58
 INVS60
 INVS65
 INVS66
 INVS80
+INVS85
+INVS95
+INVSI10
+INVSI20
 IPB_2S10PUC_ALL
 IPB_2S15PUC_ALL
 IPB_2S20PUC_ALL
@@ -1209,6 +1229,7 @@ Innovus_C
 Innovus_CPU_Opt
 Innovus_DFM
 Innovus_DFM_Opt
+Innovus_ECO_Opt
 Innovus_GigaPlace_XL_Opt
 Innovus_Hier_Opt
 Innovus_Impl_System
@@ -1256,6 +1277,7 @@ LID11
 LINAR_LIB
 LINEAR-LIB
 LINEAR_LIB
+LNX_100
 LPE
 LPL_100
 LP_Methodolog_L
@@ -1928,6 +1950,7 @@ Silicon_Synthesis_QPBS
 SimControl
 SimVision
 Sim_Cov_UNR
+Slotting
 SoC_Kit
 SoC_Verification_Kit
 SoftBlockVaryARPlace
@@ -2190,6 +2213,7 @@ VSE_InteractiveExtractor
 VSE_L
 VSE_ObsoleteExtractor
 VSE_RF
+VSRF_100
 VSS_150
 VSS_250
 VSS_350
@@ -2235,6 +2259,11 @@ Via_Automation_SKILL_API
 ViewBase
 ViewBaseEngr_ALL
 ViewBase_ALL
+ViraStack_SuperAgent_Strt_Base
+ViraStack_Super_Agent_Base
+ViraStack_Super_Agent_Base_Flx
+ViraStack_Super_Agent_Burst
+ViraStack_Super_Agent_PP
 Virtuoso_ADE_Artist
 Virtuoso_ADE_Assembler
 Virtuoso_ADE_Explorer
@@ -2392,6 +2421,9 @@ WO_226
 WO_228
 WR_INT
 Waveguide_Editor
+WiCkeD_ConstraintEditor
+WiCkeD_SchematicPorting
+WiCkeD_Verification
 WinPlace
 WireEdit
 Wreal_with_1_MMSIM
