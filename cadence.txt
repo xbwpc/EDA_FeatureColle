@@ -1075,12 +1075,12 @@ GATEENSEMBLE_WIDEWIRE
 GDS_IF
 GDT_ENTERPRISE
 GDT_IF
+GEN100
+GEN30
+GEN40
+GEN80
+GEN90
 GEN_PDK
-GEN100 
-GEN30 
-GEN40 
-GEN80 
-GEN90 
 GRANITE_EXTENSION
 GSM_Simulation_Runtime
 Gate_Ensemble_DSM
@@ -1237,6 +1237,8 @@ Innovus_Impl_System_Basic
 Innovus_MCPU_Opt
 Innovus_MS_Opt
 Innovus_PI_Opt
+Innovus_Physical_Syn_Opt
+Innovus_Synthesis
 Innovus_hfr_Opt
 IntSftContinuum
 IntSftEMX
